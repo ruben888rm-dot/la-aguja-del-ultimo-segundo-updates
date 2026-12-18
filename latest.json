@@ -1,9 +1,9 @@
 {
   "appId": "app.laaguja.ultimosegundo",
-  "versionCode": 7,
-  "versionName": "1.6",
-  "apkUrl": "https://github.com/ruben888rm-dot/la-aguja-del-ultimo-segundo-updates/releases/download/v1.6/la-aguja-del-ultimo-segundo-v1.6.apk",
-  "sha256": "5b1de9202f0a2a1e2f5da5affd9ea6a9bd646a98d3c2cd655e2f52e66ce385f2",
-  "releaseNotes": "Cinco cartas siempre visibles y enemigos estilo Souls gótico.",
+  "versionCode": 8,
+  "versionName": "1.7",
+  "apkUrl": "https://github.com/ruben888rm-dot/la-aguja-del-ultimo-segundo-updates/releases/download/v1.7/la-aguja-del-ultimo-segundo-v1.7.apk",
+  "sha256": "19419fa17918e97264b03deec51b2522bb25dfdd44c77501c76244ed52c1e707",
+  "releaseNotes": "Combate redimensionado para leerlo todo.",
   "mandatory": false
 }

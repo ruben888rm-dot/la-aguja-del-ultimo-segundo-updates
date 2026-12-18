@@ -1,9 +1,9 @@
 {
   "appId": "app.laaguja.ultimosegundo",
-  "versionCode": 3,
-  "versionName": "1.2",
-  "apkUrl": "https://github.com/ruben888rm-dot/la-aguja-del-ultimo-segundo-updates/releases/download/v1.2/la-aguja-del-ultimo-segundo-v1.2.apk",
-  "sha256": "8f97aa3257da4c19aca59c53877af92ae27965609d25ae82da556841603ffc7d",
-  "releaseNotes": "Dificultad y complejidad muy aumentadas en los tres actos, jefes con fase II, maldiciones y reliquias en filas de cinco.",
+  "versionCode": 4,
+  "versionName": "1.3",
+  "apkUrl": "https://github.com/ruben888rm-dot/la-aguja-del-ultimo-segundo-updates/releases/download/v1.3/la-aguja-del-ultimo-segundo-v1.3.apk",
+  "sha256": "07d35c71ee149f212bb893247b760523c850c7e44163827c4491b03c14b2f8d4",
+  "releaseNotes": "15 cartas nuevas, 3 reliquias y 3 pociones nuevas. Estados de cada enemigo a la izquierda de cada muñeco.",
   "mandatory": false
 }

@@ -1,9 +1,9 @@
 {
   "appId": "app.laaguja.ultimosegundo",
-  "versionCode": 2,
-  "versionName": "1.1",
-  "apkUrl": "https://github.com/ruben888rm-dot/la-aguja-del-ultimo-segundo-updates/releases/download/v1.1/la-aguja-del-ultimo-segundo-v1.1.apk",
-  "sha256": "c36c6fe9f04cfb7862bb3539344187816a41cbe2f3b570a6f0ade710084cde4c",
-  "releaseNotes": "Balance de Sabela, panel lateral de características, previsualización de mejoras, mazo de robo oculto y actualizador.",
+  "versionCode": 3,
+  "versionName": "1.2",
+  "apkUrl": "https://github.com/ruben888rm-dot/la-aguja-del-ultimo-segundo-updates/releases/download/v1.2/la-aguja-del-ultimo-segundo-v1.2.apk",
+  "sha256": "8f97aa3257da4c19aca59c53877af92ae27965609d25ae82da556841603ffc7d",
+  "releaseNotes": "Dificultad y complejidad muy aumentadas en los tres actos, jefes con fase II, maldiciones y reliquias en filas de cinco.",
   "mandatory": false
 }

@@ -1,9 +1,9 @@
 {
   "appId": "app.laaguja.ultimosegundo",
-  "versionCode": 5,
-  "versionName": "1.4",
-  "apkUrl": "https://github.com/ruben888rm-dot/la-aguja-del-ultimo-segundo-updates/releases/download/v1.4/la-aguja-del-ultimo-segundo-v1.4.apk",
-  "sha256": "67c9ee19d6d6a4b5f696962f8665e5b55c26ba1909263e9f979ff7e5c2b55859",
-  "releaseNotes": "Sin el permiso de instalar aplicaciones: las actualizaciones se descargan desde el navegador.",
+  "versionCode": 6,
+  "versionName": "1.5",
+  "apkUrl": "https://github.com/ruben888rm-dot/la-aguja-del-ultimo-segundo-updates/releases/download/v1.5/la-aguja-del-ultimo-segundo-v1.5.apk",
+  "sha256": "f6b3bc04139ce74af17af078610df4e0dbaa5a54cbd803e0e7c841cc39e8e2ef",
+  "releaseNotes": "Combate reajustado y enemigos redibujados en estilo oscuro.",
   "mandatory": false
 }

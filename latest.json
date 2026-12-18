@@ -1,9 +1,9 @@
 {
   "appId": "app.laaguja.ultimosegundo",
-  "versionCode": 4,
-  "versionName": "1.3",
-  "apkUrl": "https://github.com/ruben888rm-dot/la-aguja-del-ultimo-segundo-updates/releases/download/v1.3/la-aguja-del-ultimo-segundo-v1.3.apk",
-  "sha256": "07d35c71ee149f212bb893247b760523c850c7e44163827c4491b03c14b2f8d4",
-  "releaseNotes": "15 cartas nuevas, 3 reliquias y 3 pociones nuevas. Estados de cada enemigo a la izquierda de cada muñeco.",
+  "versionCode": 5,
+  "versionName": "1.4",
+  "apkUrl": "https://github.com/ruben888rm-dot/la-aguja-del-ultimo-segundo-updates/releases/download/v1.4/la-aguja-del-ultimo-segundo-v1.4.apk",
+  "sha256": "67c9ee19d6d6a4b5f696962f8665e5b55c26ba1909263e9f979ff7e5c2b55859",
+  "releaseNotes": "Sin el permiso de instalar aplicaciones: las actualizaciones se descargan desde el navegador.",
   "mandatory": false
 }

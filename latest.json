@@ -1,9 +1,9 @@
 {
   "appId": "app.laaguja.ultimosegundo",
-  "versionCode": 1,
-  "versionName": "1.0",
-  "apkUrl": "",
-  "sha256": "",
-  "releaseNotes": "Versión inicial.",
+  "versionCode": 2,
+  "versionName": "1.1",
+  "apkUrl": "https://github.com/ruben888rm-dot/la-aguja-del-ultimo-segundo-updates/releases/download/v1.1/la-aguja-del-ultimo-segundo-v1.1.apk",
+  "sha256": "c36c6fe9f04cfb7862bb3539344187816a41cbe2f3b570a6f0ade710084cde4c",
+  "releaseNotes": "Balance de Sabela, panel lateral de características, previsualización de mejoras, mazo de robo oculto y actualizador.",
   "mandatory": false
 }

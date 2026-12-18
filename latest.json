@@ -1,9 +1,9 @@
 {
   "appId": "app.laaguja.ultimosegundo",
-  "versionCode": 8,
-  "versionName": "1.7",
-  "apkUrl": "https://github.com/ruben888rm-dot/la-aguja-del-ultimo-segundo-updates/releases/download/v1.7/la-aguja-del-ultimo-segundo-v1.7.apk",
-  "sha256": "19419fa17918e97264b03deec51b2522bb25dfdd44c77501c76244ed52c1e707",
-  "releaseNotes": "Combate redimensionado para leerlo todo.",
+  "versionCode": 9,
+  "versionName": "1.8",
+  "apkUrl": "https://github.com/ruben888rm-dot/la-aguja-del-ultimo-segundo-updates/releases/download/v1.8/la-aguja-del-ultimo-segundo-v1.8.apk",
+  "sha256": "90ae8af3aad707f813e8e8c593065f6cdc9ed98466a3e4b83319cb14b8b9fb52",
+  "releaseNotes": "Tienda, recompensas y mazo con descripciones completas y legibles.",
   "mandatory": false
 }

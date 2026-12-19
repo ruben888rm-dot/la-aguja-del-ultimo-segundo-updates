@@ -1,9 +1,9 @@
 {
   "appId": "app.laaguja.ultimosegundo",
-  "versionCode": 10,
-  "versionName": "1.8.1",
-  "apkUrl": "https://github.com/ruben888rm-dot/la-aguja-del-ultimo-segundo-updates/releases/download/v1.8.1/la-aguja-del-ultimo-segundo-v1.8.1.apk",
-  "sha256": "a04eb9959304a1388944c22af7c88f2f8ec0d604b64384cca26df248569e5db2",
-  "releaseNotes": "El botón Fin del turno se ve entero.",
+  "versionCode": 11,
+  "versionName": "0.8.2",
+  "apkUrl": "https://github.com/ruben888rm-dot/la-aguja-del-ultimo-segundo-updates/releases/download/v0.8.2/la-aguja-del-ultimo-segundo-v0.8.2.apk",
+  "sha256": "7e072b54dc9628878636484556ad5a26510607c8415ba272cc88ad2fc0b8b52a",
+  "releaseNotes": "Intenciones completas y explicación al tocar.",
   "mandatory": false
 }

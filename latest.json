@@ -1,9 +1,9 @@
 {
   "appId": "app.laaguja.ultimosegundo",
-  "versionCode": 9,
-  "versionName": "1.8",
-  "apkUrl": "https://github.com/ruben888rm-dot/la-aguja-del-ultimo-segundo-updates/releases/download/v1.8/la-aguja-del-ultimo-segundo-v1.8.apk",
-  "sha256": "460afe8b3a36c5288748ec860e141291b4acb739a88491ab78169a40c897e575",
-  "releaseNotes": "El tiempo del último segundo: dificultad, ascensión, esquirlas y jefe supremo.",
+  "versionCode": 10,
+  "versionName": "1.8.1",
+  "apkUrl": "https://github.com/ruben888rm-dot/la-aguja-del-ultimo-segundo-updates/releases/download/v1.8.1/la-aguja-del-ultimo-segundo-v1.8.1.apk",
+  "sha256": "a04eb9959304a1388944c22af7c88f2f8ec0d604b64384cca26df248569e5db2",
+  "releaseNotes": "El botón Fin del turno se ve entero.",
   "mandatory": false
 }

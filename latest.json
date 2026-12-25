@@ -1,9 +1,9 @@
 {
   "appId": "app.laaguja.ultimosegundo",
-  "versionCode": 15,
-  "versionName": "0.8.6",
-  "apkUrl": "https://github.com/ruben888rm-dot/la-aguja-del-ultimo-segundo-updates/releases/download/v0.8.6/la-aguja-del-ultimo-segundo-v0.8.6.apk",
-  "sha256": "755c9cb27d5dfae6f068c9f984fc0622b5b5a66ae2a73c80aaa1636acad07dd3",
-  "releaseNotes": "Cartas reliquias eventos.",
+  "versionCode": 16,
+  "versionName": "0.8.7",
+  "apkUrl": "https://github.com/ruben888rm-dot/la-aguja-del-ultimo-segundo-updates/releases/download/v0.8.7/la-aguja-del-ultimo-segundo-v0.8.7.apk",
+  "sha256": "08c334ce38417408ca85cb9f3bfeaa7f7ab0b77aa00a1a34289a477e8cfb822f",
+  "releaseNotes": "Estilo boton.",
   "mandatory": false
 }

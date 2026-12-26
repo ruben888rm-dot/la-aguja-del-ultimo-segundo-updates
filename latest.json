@@ -1,9 +1,9 @@
 {
   "appId": "app.laaguja.ultimosegundo",
-  "versionCode": 18,
-  "versionName": "0.8.9",
-  "apkUrl": "https://github.com/ruben888rm-dot/la-aguja-del-ultimo-segundo-updates/releases/download/v0.8.9/la-aguja-del-ultimo-segundo-v0.8.9.apk",
-  "sha256": "3b0e314a67310493fdd7560e68cd3be3b55094e8366dcbd4f3fb744303643136",
-  "releaseNotes": "Pulido de combate.",
+  "versionCode": 19,
+  "versionName": "0.8.10",
+  "apkUrl": "https://github.com/ruben888rm-dot/la-aguja-del-ultimo-segundo-updates/releases/download/v0.8.10/la-aguja-del-ultimo-segundo-v0.8.10.apk",
+  "sha256": "86d8495fea443a046529863fc82dcd1ee239ad14b3c35a3b1499779eee11b4d8",
+  "releaseNotes": "Sonido y animaciones.",
   "mandatory": false
 }

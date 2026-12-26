@@ -1,9 +1,9 @@
 {
   "appId": "app.laaguja.ultimosegundo",
-  "versionCode": 16,
-  "versionName": "0.8.7",
-  "apkUrl": "https://github.com/ruben888rm-dot/la-aguja-del-ultimo-segundo-updates/releases/download/v0.8.7/la-aguja-del-ultimo-segundo-v0.8.7.apk",
-  "sha256": "08c334ce38417408ca85cb9f3bfeaa7f7ab0b77aa00a1a34289a477e8cfb822f",
-  "releaseNotes": "Estilo boton.",
+  "versionCode": 17,
+  "versionName": "0.8.8",
+  "apkUrl": "https://github.com/ruben888rm-dot/la-aguja-del-ultimo-segundo-updates/releases/download/v0.8.8/la-aguja-del-ultimo-segundo-v0.8.8.apk",
+  "sha256": "5319fa1c5908807fb757e82ec9f6472f6497d5a855965da53c9e529cc88dd6be",
+  "releaseNotes": "Viuda y enemigos nuevos.",
   "mandatory": false
 }

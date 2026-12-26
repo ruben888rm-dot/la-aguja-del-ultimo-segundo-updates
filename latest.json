@@ -1,9 +1,9 @@
 {
   "appId": "app.laaguja.ultimosegundo",
-  "versionCode": 23,
-  "versionName": "0.8.14",
-  "apkUrl": "https://github.com/ruben888rm-dot/la-aguja-del-ultimo-segundo-updates/releases/download/v0.8.14/la-aguja-del-ultimo-segundo-v0.8.14.apk",
-  "sha256": "fa94b86033cb84b87a73c96c6952d8cb534c47ab7b2c4349b3d16df90c2e3456",
-  "releaseNotes": "Enemigos enteros.",
+  "versionCode": 24,
+  "versionName": "0.8.15",
+  "apkUrl": "https://github.com/ruben888rm-dot/la-aguja-del-ultimo-segundo-updates/releases/download/v0.8.15/la-aguja-del-ultimo-segundo-v0.8.15.apk",
+  "sha256": "2617e56a74a18f7bc8b723ca452b936963cf50c2bf49a8994aea0895618547c0",
+  "releaseNotes": "Sin scroll.",
   "mandatory": false
 }

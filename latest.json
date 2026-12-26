@@ -1,9 +1,9 @@
 {
   "appId": "app.laaguja.ultimosegundo",
-  "versionCode": 19,
-  "versionName": "0.8.10",
-  "apkUrl": "https://github.com/ruben888rm-dot/la-aguja-del-ultimo-segundo-updates/releases/download/v0.8.10/la-aguja-del-ultimo-segundo-v0.8.10.apk",
-  "sha256": "86d8495fea443a046529863fc82dcd1ee239ad14b3c35a3b1499779eee11b4d8",
-  "releaseNotes": "Sonido y animaciones.",
+  "versionCode": 20,
+  "versionName": "0.8.11",
+  "apkUrl": "https://github.com/ruben888rm-dot/la-aguja-del-ultimo-segundo-updates/releases/download/v0.8.11/la-aguja-del-ultimo-segundo-v0.8.11.apk",
+  "sha256": "ce9a6faae5e399a8891e3467dd610c21d0d2349dfee5ba9dc3b38e899a0f67b7",
+  "releaseNotes": "Glosario y desbloqueos.",
   "mandatory": false
 }

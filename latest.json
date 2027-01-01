@@ -1,9 +1,9 @@
 {
   "appId": "app.laaguja.ultimosegundo",
-  "versionCode": 24,
-  "versionName": "0.8.15",
-  "apkUrl": "https://github.com/ruben888rm-dot/la-aguja-del-ultimo-segundo-updates/releases/download/v0.8.15/la-aguja-del-ultimo-segundo-v0.8.15.apk",
-  "sha256": "2617e56a74a18f7bc8b723ca452b936963cf50c2bf49a8994aea0895618547c0",
-  "releaseNotes": "Sin scroll.",
+  "versionCode": 26,
+  "versionName": "0.8.17",
+  "apkUrl": "https://github.com/ruben888rm-dot/la-aguja-del-ultimo-segundo-updates/releases/download/v0.8.17/la-aguja-del-ultimo-segundo-v0.8.17.apk",
+  "sha256": "05a2c06687d0f4882c4a2c8d88da17dd4de20f4d37b2d056bb0aa1ae0554572c",
+  "releaseNotes": "Botones siempre a la vista, glosario claro y deslizable, cartas grandes al terminar, equilibrio ajustado, curación del 100 % al terminar cada acto (parcial en Infierno), enemigos en grupo a buen tamaño y fondos de combate fundidos en una sola escena.",
   "mandatory": false
 }

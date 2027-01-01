@@ -1,9 +1,9 @@
 {
+  "apkUrl": "https://github.com/ruben888rm-dot/la-aguja-del-ultimo-segundo-updates/releases/download/v0.9.0/la-aguja-del-ultimo-segundo-v0.9.0.apk",
   "appId": "app.laaguja.ultimosegundo",
-  "versionCode": 26,
-  "versionName": "0.8.17",
-  "apkUrl": "https://github.com/ruben888rm-dot/la-aguja-del-ultimo-segundo-updates/releases/download/v0.8.17/la-aguja-del-ultimo-segundo-v0.8.17.apk",
-  "sha256": "05a2c06687d0f4882c4a2c8d88da17dd4de20f4d37b2d056bb0aa1ae0554572c",
-  "releaseNotes": "Botones siempre a la vista, glosario claro y deslizable, cartas grandes al terminar, equilibrio ajustado, curación del 100 % al terminar cada acto (parcial en Infierno), enemigos en grupo a buen tamaño y fondos de combate fundidos en una sola escena.",
-  "mandatory": false
+  "mandatory": false,
+  "releaseNotes": "Nueva heroína: La Titiritera de los hilos rotos, que ata Hilos a los enemigos para que se peguen entre ellos, con los hilos dibujados sobre la escena. Expansión a 235 cartas, 83 reliquias, 49 pociones y 46 eventos, 3 enemigos nuevos y equilibrio ajustado.",
+  "sha256": "38264a5682ad2f7bb42b5effaeff380f65ff93e5f6f262a4e61c95edd50a3693",
+  "versionCode": 27,
+  "versionName": "0.9.0"
 }
